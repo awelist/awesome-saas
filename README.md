@@ -52,6 +52,7 @@
 - [Recurly](https://recurly.com/) – Subscription management platform for SaaS and digital goods.
 - [Lemon Squeezy](https://www.lemonsqueezy.com/) – Merchant of record for SaaS, apps, and digital downloads.
 - [Braintree](https://www.braintreepayments.com/) – Payment processing and subscription features powered by PayPal.
+- [IMBA Wallet](https://imbawallet.com/) – Crypto-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and an Ed25519 Agent Payments API & MIT MCP server for SaaS and autonomous agents.
 
 ## Databases & Storage
 
