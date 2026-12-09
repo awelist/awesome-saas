@@ -43,6 +43,7 @@
 - [Supabase Auth](https://supabase.com/auth) – Open-source authentication using PostgreSQL and JWT.
 - [Ory](https://www.ory.sh/) – Open-source identity and access management for modern apps.
 - [Okta](https://www.okta.com/) – Enterprise-grade identity provider for SaaS access and workforce management.
+- [secuveri](https://secuveri.com/) – Identity and age verification API from Switzerland: ID and NFC chip checks, liveness, face match, with a free sandbox and paid usage.
 
 ## Payments, Billing & Subscriptions
 
