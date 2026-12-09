@@ -12,6 +12,8 @@
 
 ## Contents
 
+- [LaunchFilter](https://launchfilter.com) - Directory audit database and free trap checker covering 766 startup directories and 31 clone networks.
+
 - [SaaS Boilerplates & Starter Kits](#saas-boilerplates--starter-kits)
 - [Authentication & User Management](#authentication--user-management)
 - [Payments, Billing & Subscriptions](#payments-billing--subscriptions)
