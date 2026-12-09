@@ -117,6 +117,7 @@
 
 ## Growth, Marketing & Sales
 
+- [LaunchFilter](https://launchfilter.com/) – Audited directory database and stateless MCP server for filtering 776 launch channels by DR, 6-month traffic trends, and badge traps.
 - [HubSpot](https://www.hubspot.com/) – CRM and marketing automation for SaaS companies.
 - [Mailchimp](https://mailchimp.com/) – Email marketing platform for onboarding and retention.
 - [ConvertKit](https://convertkit.com/) – Creator-focused email marketing ideal for SaaS landing pages.
