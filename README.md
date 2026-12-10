@@ -23,6 +23,7 @@
 - [DevOps, CI/CD & Automation](#devops-cicd--automation)
 - [Documentation & Onboarding Tools](#documentation--onboarding-tools)
 - [Growth, Marketing & Sales](#growth-marketing--sales)
+- [Scheduling & Booking](#scheduling--booking)
 - [Learning Resources](#learning-resources)
 - [Related Awesome Lists](#related-awesome-lists)
 
@@ -125,6 +126,10 @@
 - [Fathom Analytics](https://usefathom.com/) – Privacy-first analytics ideal for SaaS businesses operating in regulated markets.
 - [Beton Inspector](https://github.com/getbeton/inspector) – Open-source revenue intelligence that connects PostHog product usage to your CRM and detects buying, expansion, and churn signals. Self-hostable (AGPLv3).
 - [Speak AI](https://speakai.co) – Conversation intelligence platform for call scoring, sales coaching, transcription, and workflow automation.
+
+## Scheduling & Booking
+
+- [Rimal Studio Booking](https://booking-web-nza4.onrender.com) – Bilingual (Arabic/English) appointment-booking system with live availability, instant confirmation, and automatic reminders; open-source (MIT) and self-hostable.
 
 ## Learning Resources
 
