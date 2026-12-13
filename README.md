@@ -117,6 +117,7 @@
 
 ## Growth, Marketing & Sales
 
+- [Cellwell for Google Sheets](https://addons.greatwork.company/sheets-text-tools) - Text tools for Google Sheets: split names, merge columns, change case, clean, extract and random data, previewed first and undoable.
 - [HubSpot](https://www.hubspot.com/) – CRM and marketing automation for SaaS companies.
 - [Mailchimp](https://mailchimp.com/) – Email marketing platform for onboarding and retention.
 - [ConvertKit](https://convertkit.com/) – Creator-focused email marketing ideal for SaaS landing pages.
