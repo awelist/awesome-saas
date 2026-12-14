@@ -79,6 +79,7 @@
 - [Algolia](https://www.algolia.com/) – Hosted search API powering fast, relevant search UX.
 - [SendGrid](https://sendgrid.com/) – Email API for transactional and marketing emails.
 - [Twilio](https://www.twilio.com/) – Messaging, voice, and SMS API for customer communications.
+- [email-validation.org](https://email-validation.org/) – Email verification API for checking addresses at sign-up or before a bulk import, with bulk list uploads and webhooks.
 
 ## Customer Support & Communication
 
