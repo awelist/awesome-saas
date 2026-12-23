@@ -53,6 +53,7 @@
 - [Recurly](https://recurly.com/) – Subscription management platform for SaaS and digital goods.
 - [Lemon Squeezy](https://www.lemonsqueezy.com/) – Merchant of record for SaaS, apps, and digital downloads.
 - [Braintree](https://www.braintreepayments.com/) – Payment processing and subscription features powered by PayPal.
+- [Plandalf](https://plandalf.com/) – Embeddable checkouts on top of Stripe for one-time prices, subscriptions, free trials and plan upgrades.
 
 ## Databases & Storage
 
