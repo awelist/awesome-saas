@@ -53,6 +53,7 @@
 - [Recurly](https://recurly.com/) – Subscription management platform for SaaS and digital goods.
 - [Lemon Squeezy](https://www.lemonsqueezy.com/) – Merchant of record for SaaS, apps, and digital downloads.
 - [Braintree](https://www.braintreepayments.com/) – Payment processing and subscription features powered by PayPal.
+- [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) – Free, no-signup calculator for eBay final value fees by category, showing what eBay takes and what the seller keeps on $50, $100 and $200 sales.
 
 ## Databases & Storage
 
