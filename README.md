@@ -52,6 +52,7 @@
 - [Chargebee](https://www.chargebee.com/) – Subscription billing, invoicing, and revenue operations platform.
 - [Recurly](https://recurly.com/) – Subscription management platform for SaaS and digital goods.
 - [Lemon Squeezy](https://www.lemonsqueezy.com/) – Merchant of record for SaaS, apps, and digital downloads.
+- [Lemon Squeezy Migration Risk Checker](https://checker.jingdeng.dpdns.org) – Free browser-based checker that scores Lemon Squeezy to Stripe migration risk from seven questions.
 - [Braintree](https://www.braintreepayments.com/) – Payment processing and subscription features powered by PayPal.
 
 ## Databases & Storage
