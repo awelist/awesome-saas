@@ -81,6 +81,7 @@
 - [SendGrid](https://sendgrid.com/) – Email API for transactional and marketing emails.
 - [Twilio](https://www.twilio.com/) – Messaging, voice, and SMS API for customer communications.
 - [email-validation.org](https://email-validation.org/) – Email verification API for checking addresses at sign-up or before a bulk import, with bulk list uploads and webhooks.
+- [NENE Video](https://nene.video/) – Browser-based AI motion graphics generator for 60fps product launch videos and explainers, with one-time credit packs and a zero-auth remote MCP server.
 
 ## Customer Support & Communication
 
