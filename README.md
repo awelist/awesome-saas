@@ -129,6 +129,7 @@
 - [Sofia](https://www.sofia-post.com/en) – Draft and schedule social posts from a media library and compare engagement across networks.
 - [Speak AI](https://speakai.co) – Conversation intelligence platform for call scoring, sales coaching, transcription, and workflow automation.
 - [Revenue Scout](https://revenuescout.ai/) – Finds public posts from people asking for help a business can offer and sends selected leads to tools such as HubSpot or Google Sheets.
+- [Airscale](https://airscale.io) – B2B lead generation and waterfall email and phone enrichment across 30+ data providers, with AI research agents and CRM and outreach integrations.
 
 ## Learning Resources
 
