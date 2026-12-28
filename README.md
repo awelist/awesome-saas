@@ -76,6 +76,7 @@
 
 - [Zapier](https://zapier.com/) – Automation platform for integrating SaaS apps and workflows.
 - [n8n](https://n8n.io/) – Open-source workflow automation and API orchestration.
+- [QuickSinq](https://quicksinq.com/) – Gives teams using PayPal Business and Wave Accounting a review queue for supported sales and fees before posting them to Wave.
 - [Segment](https://segment.com/) – Customer data platform for tracking, routing, and unifying analytics events.
 - [Algolia](https://www.algolia.com/) – Hosted search API powering fast, relevant search UX.
 - [SendGrid](https://sendgrid.com/) – Email API for transactional and marketing emails.
