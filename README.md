@@ -1,30 +1,31 @@
-# Awesome SaaS (Software as a Service) [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome SaaS (Software as a Service)
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [SaaS Boilerplates & Starter Kits](#saas-boilerplates-starter-kits)
+- [Authentication & User Management](#authentication-user-management)
+- [Payments, Billing & Subscriptions](#payments-billing-subscriptions)
+- [Databases & Storage](#databases-storage)
+- [Hosting, Deployment & Infrastructure](#hosting-deployment-infrastructure)
+- [APIs & Integrations](#apis-integrations)
+- [Customer Support & Communication](#customer-support-communication)
+- [Analytics, Metrics & Monitoring](#analytics-metrics-monitoring)
+- [DevOps, CI/CD & Automation](#devops-cicd-automation)
+- [Documentation & Onboarding Tools](#documentation-onboarding-tools)
+- [Growth, Marketing & Sales](#growth-marketing-sales)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, frameworks, APIs, platforms, playbooks, templates, and learning resources for building, launching, scaling, and operating **SaaS (Software as a Service)** products.
-
-## Contents
-
-- [SaaS Boilerplates & Starter Kits](#saas-boilerplates--starter-kits)
-- [Authentication & User Management](#authentication--user-management)
-- [Payments, Billing & Subscriptions](#payments-billing--subscriptions)
-- [Databases & Storage](#databases--storage)
-- [Hosting, Deployment & Infrastructure](#hosting-deployment--infrastructure)
-- [APIs & Integrations](#apis--integrations)
-- [Customer Support & Communication](#customer-support--communication)
-- [Analytics, Metrics & Monitoring](#analytics-metrics--monitoring)
-- [DevOps, CI/CD & Automation](#devops-cicd--automation)
-- [Documentation & Onboarding Tools](#documentation--onboarding-tools)
-- [Growth, Marketing & Sales](#growth-marketing--sales)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## SaaS Boilerplates & Starter Kits
 
@@ -133,16 +134,19 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [Stripe SaaS Tutorials](https://stripe.com/docs/billing) – Guides for subscription billing and SaaS monetization.
 - [Google Cloud SaaS Architecture](https://cloud.google.com/architecture/) – Reference designs and patterns for SaaS platforms.
 - [AWS SaaS Factory](https://aws.amazon.com/saas/) – SaaS-specific best practices and implementation guides.
 
 ### Guides
+
 - [SaaS Metrics Guide](https://www.forentrepreneurs.com/saas-metrics/) – Definitive guide to ARR, churn, LTV, CAC, and unit economics.
 - [The SaaS Sales Model](https://tomtunguz.com/) – SaaS pricing, funnels, and acquisition strategies.
 - [Platform Engineering for SaaS](https://platformengineering.org/) – Guidance for building scalable SaaS infrastructure.
 
 ### Courses
+
 - *SaaS Blueprint* – Course on building and launching SaaS businesses.
 - *Micro-SaaS Mastery* – Training focused on niche SaaS product creation.
 - *Full-Stack SaaS Developer Bootcamp* – Engineering-focused SaaS development track.
@@ -162,4 +166,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
